@@ -1,2 +1,2 @@
-# scriptable
-A collection of js for scriptable ios app.
+# Scriptable
+A collection of js for [Scriptable iOS app](https://scriptable.app/).
